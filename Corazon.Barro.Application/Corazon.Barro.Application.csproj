@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="15.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Corazon.Barro.Domain\Corazon.Barro.Domain.csproj" />
+    <ProjectReference Include="..\Corazon.Barro.Infraestructure\Corazon.Barro.Infraestructure.csproj" />
+  </ItemGroup>
+
+</Project>

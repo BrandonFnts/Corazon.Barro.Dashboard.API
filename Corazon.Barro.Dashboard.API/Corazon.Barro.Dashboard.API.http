@@ -1,0 +1,6 @@
+@Corazon.Barro.Dashboard.API_HostAddress = http://localhost:5062
+
+GET {{Corazon.Barro.Dashboard.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
